@@ -1,5 +1,7 @@
-## Hi there 👋
+## Hey there 👋
+I'm Alexandr, a Software Engineering student based in Germany.
 
+Interested in Python backend development, REST APIs, databases, machine learning, and AI-powered applications.
 <!--
 **alexandrran/alexandrran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
